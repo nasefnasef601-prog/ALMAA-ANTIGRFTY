@@ -1,0 +1,110 @@
+﻿[
+    {
+        "Command":  "npm --prefix server run build",
+        "Status":  "PASS",
+        "ExitCode":  0,
+        "DurationSeconds":  38.21
+    },
+    {
+        "Command":  "npm run typecheck",
+        "Status":  "PASS",
+        "ExitCode":  0,
+        "DurationSeconds":  106.58
+    },
+    {
+        "Command":  "npm run build",
+        "Status":  "PASS",
+        "ExitCode":  0,
+        "DurationSeconds":  76.2
+    },
+    {
+        "Command":  "npm run smoke:health-readiness",
+        "Status":  "PASS",
+        "ExitCode":  0,
+        "DurationSeconds":  2.21
+    },
+    {
+        "Command":  "npm run smoke:production-hardening",
+        "Status":  "PASS",
+        "ExitCode":  0,
+        "DurationSeconds":  2.13
+    },
+    {
+        "Command":  "npm run smoke:frontend:strict",
+        "Status":  "PASS",
+        "ExitCode":  0,
+        "DurationSeconds":  10.91
+    },
+    {
+        "Command":  "npm run smoke:auth-cookie",
+        "Status":  "PASS",
+        "ExitCode":  0,
+        "DurationSeconds":  1.95
+    },
+    {
+        "Command":  "npm run smoke:csrf",
+        "Status":  "PASS",
+        "ExitCode":  0,
+        "DurationSeconds":  2.13
+    },
+    {
+        "Command":  "npm run smoke:seo",
+        "Status":  "PASS",
+        "ExitCode":  0,
+        "DurationSeconds":  2.3
+    },
+    {
+        "Command":  "npm run smoke:security-rbac-phase6",
+        "Status":  "PASS",
+        "ExitCode":  0,
+        "DurationSeconds":  2.1
+    },
+    {
+        "Command":  "npm run smoke:database",
+        "Status":  "PASS",
+        "ExitCode":  0,
+        "DurationSeconds":  1.91
+    },
+    {
+        "Command":  "npm run smoke:notifications",
+        "Status":  "PASS",
+        "ExitCode":  0,
+        "DurationSeconds":  1.82
+    },
+    {
+        "Command":  "npm run smoke:learning-quiz",
+        "Status":  "PASS",
+        "ExitCode":  0,
+        "DurationSeconds":  7.53
+    },
+    {
+        "Command":  "npm run smoke:student-journey",
+        "Status":  "PASS",
+        "ExitCode":  0,
+        "DurationSeconds":  5.07
+    },
+    {
+        "Command":  "npm run smoke:results",
+        "Status":  "PASS",
+        "ExitCode":  0,
+        "DurationSeconds":  1.9
+    },
+    {
+        "Command":  "npm run smoke:payment-providers",
+        "Status":  "PASS",
+        "ExitCode":  0,
+        "DurationSeconds":  1.7
+    },
+    {
+        "Command":  "npm run smoke:monitoring",
+        "Status":  "PASS",
+        "ExitCode":  0,
+        "DurationSeconds":  1.53
+    },
+    {
+        "Command":  "npm run smoke:sentry-runtime",
+        "Status":  "PASS",
+        "ExitCode":  0,
+        "DurationSeconds":  2.05
+    }
+]
